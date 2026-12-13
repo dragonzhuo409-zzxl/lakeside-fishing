@@ -50,3 +50,9 @@ Canvas 2D 场景：生成图湖畔黄昏主视觉（压缩内嵌 data URI，离�
 码头小船渔夫、飞鸟、夜晚萤火虫、粒子水花、雨幕、芦苇前景；金鳞锦鲤生成图用于
 图鉴页与史诗 / 传说鱼捕获展示。WebAudio 合成音效（抛竿、水花、咬钩、收线、
 断线、金币、钓获琶音），无任何外部请求。封面图见 `screenshots/00-cover-lakeside.jpg`。
+
+![make.fun](https://make.fun/badge/best-fishing-game-20261213-1200.svg)
+![rank](https://make.fun/badge/best-fishing-game-20261213-1200/dragonzhuo409-zzxl/lakeside-fishing/rank.svg)
+![reward](https://make.fun/badge/best-fishing-game-20261213-1200/dragonzhuo409-zzxl/lakeside-fishing/reward.svg)
+
+Bounty: https://make.fun/bounty/best-fishing-game-20261213-1200
